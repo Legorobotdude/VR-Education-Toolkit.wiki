@@ -6,9 +6,14 @@ Here are some other sources:
 
 [Unity Asset Store](https://www.assetstore.unity3d.com/en/#!/search/page=1/sortby=popularity/query=category:0&price:0)
 
-[Turbo-Squid](https://www.turbosquid.com/Search/3D-Models/free)
+[SketchFab](https://sketchfab.com/tags/free)
 
-[CG-Trader](https://www.cgtrader.com/free-3d-models)
+[Turbo-Squid](https://www.turbosquid.com/Search/3D-Models/free)
 
 [Free-3D](https://free3d.com/)
 
+[Clara-io](https://clara.io/library)
+
+[3D Export](https://3dexport.com/free-3d-models)
+
+[CG-Trader](https://www.cgtrader.com/free-3d-models)
